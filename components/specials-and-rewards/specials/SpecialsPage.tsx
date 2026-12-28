@@ -5762,6 +5762,21 @@ const SpecialsPage: React.FC<SpecialsPageProps> = ({ data }) => {
                   />
                 </picture>
               )}
+              <div
+                className="mod_column viewport container viewport container in-viewport"
+                data-s3-module="true"
+              >
+                <div className="row text-center" data-api-key="content">
+                  <div className="item">
+                    <img
+                      src="https://res.cloudinary.com/dq0bv42no/image/upload/v1797935640/payload-media/WhatsApp%20Image%202026-12-22%20at%201.25.31%20AM-1797935640222-7berwd.jpg"
+                      alt=""
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+
               <div className="inner" data-api-key="content">
                 <h2 style={{ color: introSection.headingColor }}>
                   {introSection.heading}
